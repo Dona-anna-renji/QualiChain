@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+# OS
+.DS_Store
+Thumbs.db
